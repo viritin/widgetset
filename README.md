@@ -23,7 +23,29 @@ This project can also serve as an example of how you can utilize the same approa
 - **`sb`** - Includes the `core` module and Vaadin Spring Boot starter (with recommended exclusions) and a free distribution of the Viritin add-on.
 - **`jbang-starter`** - Provides everything needed to create a Vaadin-based GUI for a JBang-based script or utility app.
 
-See the `example` directory for usage examples.
+See the `examples` directory for usage examples.
+
+## Building this version
+
+Use JDK 25 and Maven 3.9 or newer. This development version uses Vaadin
+`25.4.0` and Spring Boot `4.2.1`. Build and install the widgetset before
+running the examples, which depend on the local `25.4.0-SNAPSHOT` artifacts:
+
+```bash
+mvn clean install
+```
+
+The `core` build generates the frontend bundle; applications consuming it do
+not need a frontend build. The independent custom widgetset examples can be
+built with `mvn -f examples/custom-widgetset/pom.xml clean verify`.
+
+The Quarkus example uses `3.40.2`, matching the version used by Vaadin's
+`25.4.0` extension. WAR examples use Jetty 12.1 with Servlet 6.1 (EE11).
+
+To build and test the Spring Boot example in a real browser, run
+`jbang examples/sprin-boot-app/smoke.java examples/sprin-boot-app`.
+See the [smoke test instructions](examples/sprin-boot-app/README.md) for requirements
+and diagnostic artifacts.
 
 ## Using JBang
 
@@ -45,8 +67,8 @@ Replace the content of the generated `hello.java` file with the following:
 
 ```java
 ///usr/bin/env jbang "$0" "$@" ; exit $?
-//JAVA 17
-//DEPS in.virit.ws:jbang-starter:24.6.1
+//JAVA 25+
+//DEPS in.virit.ws:jbang-starter:25.4.0-SNAPSHOT
 
 package bang;
 

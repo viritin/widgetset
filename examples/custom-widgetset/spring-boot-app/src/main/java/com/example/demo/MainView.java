@@ -5,6 +5,7 @@ import com.flowingcode.vaadin.addons.relativetime.Precision;
 import com.flowingcode.vaadin.addons.relativetime.RelativeTime;
 import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.html.Paragraph;
+import com.vaadin.flow.component.orderedlayout.FlexLayout;
 import com.vaadin.flow.component.orderedlayout.VerticalLayout;
 import com.vaadin.flow.component.textfield.TextField;
 import com.vaadin.flow.router.Route;
@@ -12,7 +13,7 @@ import com.vaadin.flow.router.Route;
 import java.time.Instant;
 
 @Route
-public class MainView extends VerticalLayout {
+public class MainView extends FlexLayout {
 
     public MainView() {
         add("It works!? This dark sunset glass theme and custom widgets, coming in via mywidgetset module. No front-end build at all.");

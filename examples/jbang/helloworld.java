@@ -1,6 +1,6 @@
 ///usr/bin/env jbang "$0" "$@" ; exit $?
-//JAVA 17+
-//DEPS in.virit.ws:jbang-starter:24.6.2
+//JAVA 25+
+//DEPS in.virit.ws:jbang-starter:25.4.0-SNAPSHOT
 
 package bang;
 

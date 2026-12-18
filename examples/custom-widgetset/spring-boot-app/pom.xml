@@ -6,7 +6,7 @@
         <!-- this app is using spring boot parent, but this is by no means necessary -->
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.0</version>
+        <version>4.2.1</version>
         <relativePath/>
     </parent>
     <groupId>org.example</groupId>
@@ -15,11 +15,15 @@
     <name>my-app1</name>
     <description>Demo project for Spring Boot with Vaadin Flow (with pre-built front-end bundle).</description>
 
+    <properties>
+        <java.version>25</java.version>
+    </properties>
+
     <dependencies>
         <dependency>
             <groupId>com.vaadin</groupId>
             <artifactId>vaadin-spring-boot-starter</artifactId>
-            <version>25.2.6</version>
+            <version>25.4.0</version>
         </dependency>
         <dependency>
             <groupId>org.example</groupId>
